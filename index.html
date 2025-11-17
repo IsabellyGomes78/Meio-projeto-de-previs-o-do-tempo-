@@ -10,13 +10,14 @@
       href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300&display=swap"
       rel="stylesheet"
     />
-    <script src="scripts.js"></script>
+    <script src="scripts.js" defer></script>
     <title>previsão do tempo</title>
   </head>
   <body>
     <div class="caixagrande">
       <input class="imput-cidade" placeholder="digite a cidade" />
-      <button class="botão-buscar">
+
+      <button class="botão-buscar" onclick="cliqueiNoBotao()">
         <img
           class="img-busca"
           alt="busca"
@@ -24,17 +25,18 @@
           width="15"
         />
       </button>
+
       <div class="caixamedia">
         <h2 class="cidade">previsão em são paulo</h2>
         <p class="temp">21 c</p>
         <p class="nublado">nublado</p>
       </div>
+
       <div class="caixamenor">
         <img
           class="img-previsao"
           src="https://openweathermap.org/img/wn/04n.png"
         />
-
         <p class="nublado">nublado</p>
       </div>
       <p class="umidade">Umidade: 76%</p>
